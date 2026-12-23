@@ -1,0 +1,24 @@
+{
+  "name": "com.codomaster.uniclock",
+  "displayName": "Uniclock",
+  "version": "1.0.0",
+  "unity": "6000.0",
+  "description": "A clock for Unity rewards and cooldowns. Track elapsed time across restarts, synchronize UTC over HTTPS and measure active play time independently.",
+  "license": "MIT",
+  "author": {
+    "name": "Codomaster",
+    "email": "codomaster.me@gmail.com",
+    "url": "https://codomaster.tilda.ws/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KurbanismailovZaur/Uniclock.git"
+  },
+  "documentationUrl": "https://app.notion.com/p/mashabela/Uniclock-43fb35befbee80fa9331e8bd6ac59b49",
+  "changelogUrl": "https://github.com/KurbanismailovZaur/Uniclock/blob/v1.0.0/CHANGELOG.md",
+  "licensesUrl": "https://github.com/KurbanismailovZaur/Uniclock/blob/v1.0.0/LICENSE.md",
+  "keywords": ["clock", "time", "timer", "offline", "cooldown", "mobile"],
+  "dependencies": {
+    "com.unity.modules.unitywebrequest": "1.0.0"
+  }
+}

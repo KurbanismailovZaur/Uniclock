@@ -1,0 +1,10 @@
+{
+    "name": "Uniclock.Runtime.Tests",
+    "references": ["Uniclock"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "versionDefines": [
+        { "name": "com.unity.test-framework", "expression": "1.0.0", "define": "UNICLOCK_TEST_FRAMEWORK" }
+    ],
+    "defineConstraints": ["UNICLOCK_TEST_FRAMEWORK"],
+    "autoReferenced": false
+}
